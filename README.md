@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/backend-siber.svg" alt="Yağmur Erol – Backend Developer, Cybersecurity" width="100%"></p>
+<p align="center"><img src="assets/yagmur-erol.svg" alt="Yağmur Erol – Backend Developer, Cybersecurity" width="100%"></p>
 
 <p align="center">
   <a href="https://yagmurerol-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B7A5B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
