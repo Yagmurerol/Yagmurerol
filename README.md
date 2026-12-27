@@ -58,7 +58,7 @@ Software Engineering student at Doğuş University. I build backend services wit
 | Project | About | Stack |
 |---|---|---|
 | [**AI-Guard**](https://github.com/AI-Guard-Team/ai-guard) | Zero-trust online exam security platform. I worked on the Windows security agent, zero-trust components, Docker and security testing. | .NET · React · Python |
-| **Radde** (coming soon) | Tool that finds authorization flaws (BOLA, BFLA) in REST APIs. Two-person project. | Python · FastAPI · React |
+| **Radde** (coming soon) | Tool that finds authorization flaws (BOLA, BFLA) in REST APIs. I built the engine core, demo API, React dashboard and CI gate. Two-person project. | Python · FastAPI · React · Docker |
 | [**BankLite**](https://github.com/Yagmurerol/BankLite.Api) | Internet banking prototype with 2FA, HttpOnly cookie sessions, atomic transfers and account lockout. | .NET · Angular · SQL Server |
 | [**BankLite Vulnerable**](https://github.com/Yagmurerol/BankLite.Api---vulnerable) | Intentionally vulnerable version for practising web security. Training only. | .NET · OWASP |
 | [**Memory Lane**](https://github.com/software-lecture-labs/memory-lane) | Android memory journal with photos, map and calendar. Team project. | Java · Spring Boot · PostgreSQL |
