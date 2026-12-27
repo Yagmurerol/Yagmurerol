@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/terminal.svg" alt="Yağmur Erol – Backend Developer, Application Security" width="100%"></p>
+<p align="center"><img src="assets/backend-siber.svg" alt="Yağmur Erol – Backend Developer, Cybersecurity" width="100%"></p>
 
 <p align="center">
   <a href="https://yagmurerol-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B7A5B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -6,7 +6,7 @@
   <a href="mailto:yagmurerol57@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-Software Engineering student at **Doğuş University**, İstanbul. I build backend services with .NET and Spring Boot, then test them for security problems. Internships at **Intertech**, **VakıfBank** and **Ulutek Teknopark**.
+Software Engineering student at **Doğuş University**, İstanbul. I focus on **backend development** and **cybersecurity**: I build services with .NET and Spring Boot, then test them for security problems. Internships at **Intertech**, **VakıfBank** and **Ulutek Teknopark**.
 
 ## Skills
 
