@@ -1,26 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security, Doğuş University, İstanbul">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security, Doğuş University, İstanbul. An umbrella protects a database from a rain of attacks.">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#E9F9E3"/><stop offset=".55" stop-color="#BFF0BE"/><stop offset="1" stop-color="#7FDDA0"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#EFFBEA"/><stop offset=".55" stop-color="#CDF4CB"/><stop offset="1" stop-color="#93E3AE"/></linearGradient>
 <clipPath id="c"><rect width="1200" height="350" rx="22"/></clipPath>
-<clipPath id="w"><rect x="656" y="98" width="366" height="196"/></clipPath>
 </defs>
 <style>
-.cover,.show,.shield,.tick,.lock{animation-duration:11s;animation-iteration-count:infinite}
-.cover{animation-timing-function:steps(24,end)}
-.k1{animation-name:k1}.k2{animation-name:k2}.k3{animation-name:k3}
-.s1{animation-name:s1}.s2{animation-name:s2}
-.shield{animation-name:sh}.tick{stroke-dasharray:90;animation-name:tk}.lock{animation-name:lk}
-.cur{animation:bl 1s steps(1) infinite}
-@keyframes k1{0%,4%{transform:translateX(0)}15%,100%{transform:translateX(330px)}}
-@keyframes k2{0%,30%{transform:translateX(0)}42%,100%{transform:translateX(330px)}}
-@keyframes k3{0%,48%{transform:translateX(0)}59%,100%{transform:translateX(330px)}}
-@keyframes s1{0%,19%{opacity:0}19.5%,100%{opacity:1}}
-@keyframes s2{0%,63%{opacity:0}63.5%,100%{opacity:1}}
-@keyframes sh{0%,19%{fill:#2F6F4A}20%,42%{fill:#D9503F}46%,100%{fill:#138A4A}}
-@keyframes lk{0%,42%{opacity:1}46%,100%{opacity:0}}
-@keyframes tk{0%,63%{stroke-dashoffset:90}70%,100%{stroke-dashoffset:0}}
-@keyframes bl{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.cover{display:none}.lock{opacity:0}.show,.shield,.tick,.lock,.cur{animation:none}}
+.d{fill:#2E8BC0;animation:fall 1.4s cubic-bezier(.5,0,.9,.7) infinite}
+.sp{fill:none;stroke:#2E8BC0;stroke-width:3;stroke-linecap:round;opacity:0;animation:splash 1.4s linear infinite}
+.a{animation:hitr 6s infinite}.l{animation-name:hitl}
+.u{transform-origin:925px 316px;animation:sway 5s ease-in-out infinite}
+.ok{transform-origin:1000px 262px;animation:pulse 2s ease-in-out infinite}
+@keyframes fall{0%{transform:translateY(var(--f));opacity:1}82%{transform:translateY(0);opacity:1}83%,100%{transform:translateY(0);opacity:0}}
+@keyframes splash{0%,82%{opacity:0}84%{opacity:1}100%{opacity:0}}
+@keyframes hitr{0%{transform:translateY(-150px);animation-timing-function:ease-in}16%{transform:none;animation-timing-function:ease-out}25%{transform:translate(72px,-6px) rotate(18deg);opacity:1;animation-timing-function:ease-in}40%{transform:translate(190px,150px) rotate(70deg);opacity:0}41%,100%{transform:translateY(-150px);opacity:0}}
+@keyframes hitl{0%{transform:translateY(-150px);animation-timing-function:ease-in}16%{transform:none;animation-timing-function:ease-out}25%{transform:translate(-66px,-8px) rotate(-18deg);opacity:1;animation-timing-function:ease-in}40%{transform:translate(-150px,150px) rotate(-70deg);opacity:0}41%,100%{transform:translateY(-150px);opacity:0}}
+@keyframes sway{50%{transform:rotate(1.6deg)}}
+@keyframes pulse{50%{transform:scale(1.09)}}
+@media (prefers-reduced-motion:reduce){.d,.sp,.a,.l,.u,.ok{animation:none}}
 </style>
 <g clip-path="url(#c)">
 <rect width="1200" height="350" fill="url(#g)"/>
@@ -34,20 +29,32 @@
 <text x="114" y="228" font-size="21">Doğuş University</text><text x="349" y="228" font-size="21">İstanbul</text>
 <text x="75" y="264" font-size="20" fill="#2F6546">C#, .NET, Spring Boot, OWASP</text>
 </g></g>
-<rect x="648" y="52" width="382" height="250" rx="14" fill="#10301E" stroke="#fff" stroke-width="4"/>
-<circle cx="672" cy="76" r="6.5" fill="#FF6B5E"/><circle cx="694" cy="76" r="6.5" fill="#FFC64A"/><circle cx="716" cy="76" r="6.5" fill="#5FE08E"/>
-<path d="M650 98H1028" stroke="#2C5A3E" stroke-width="2"/>
-<g clip-path="url(#w)" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="18" fill="#E9F9E3">
-<text x="674" y="133"><tspan fill="#5FE08E">$</tspan> curl /accounts/1043</text>
-<rect class="cover k1" x="672" y="114" width="352" height="28" fill="#10301E"/>
-<g class="show s1"><text x="674" y="165" fill="#FF9384" font-weight="700">200 OK  data leaked</text></g>
-<text x="674" y="203"><tspan fill="#5FE08E">$</tspan> add access-check</text>
-<rect class="cover k2" x="672" y="184" width="352" height="28" fill="#10301E"/>
-<text x="674" y="241"><tspan fill="#5FE08E">$</tspan> curl /accounts/1043</text>
-<rect class="cover k3" x="672" y="222" width="352" height="28" fill="#10301E"/>
-<g class="show s2"><text x="674" y="273" fill="#7DF0A5" font-weight="700">403 Forbidden</text><rect class="cur" x="822" y="258" width="10" height="19" fill="#E9F9E3"/></g>
-</g>
-<path class="shield" d="M1076 118 1152 146V196C1152 236 1120 258 1076 274 1032 258 1000 236 1000 196V146Z" fill="#138A4A" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
-<g class="lock" opacity="0"><rect x="1052" y="188" width="48" height="38" rx="6" fill="#fff"/><path d="M1062 188v-12a14 14 0 0 1 27-5" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
-<path class="tick" d="M1047 196 1068 218 1107 174" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640 338H1200" stroke="#5DB980" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+<g transform="translate(668 326) scale(0.77)"><path class="d" style="--f:-462px;animation-duration:2.11s;animation-delay:-0.99s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:2.11s;animation-delay:-0.99s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(690 333) scale(1.07)"><path class="d" style="--f:-339px;animation-duration:1.77s;animation-delay:-1.46s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.77s;animation-delay:-1.46s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(712 318) scale(0.77)"><path class="d" style="--f:-452px;animation-duration:1.69s;animation-delay:-1.08s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.69s;animation-delay:-1.08s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(735 318) scale(0.95)"><path class="d" style="--f:-366px;animation-duration:1.9s;animation-delay:-0.15s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.9s;animation-delay:-0.15s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1120 318) scale(0.77)"><path class="d" style="--f:-452px;animation-duration:1.94s;animation-delay:-1.46s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.94s;animation-delay:-1.46s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1142 333) scale(0.77)"><path class="d" style="--f:-471px;animation-duration:1.9s;animation-delay:-2.44s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.9s;animation-delay:-2.44s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1164 318) scale(0.79)"><path class="d" style="--f:-441px;animation-duration:1.79s;animation-delay:-0.36s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.79s;animation-delay:-0.36s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1186 326) scale(0.79)"><path class="d" style="--f:-451px;animation-duration:1.94s;animation-delay:-1.71s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.94s;animation-delay:-1.71s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(775 123) scale(0.78)"><path class="d" style="--f:-197px;animation-duration:1.04s;animation-delay:-0.47s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:1.04s;animation-delay:-0.47s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(805 100) scale(0.97)"><path class="d" style="--f:-134px;animation-duration:0.95s;animation-delay:-1.41s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.95s;animation-delay:-1.41s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(838 84) scale(1.02)"><path class="d" style="--f:-112px;animation-duration:0.85s;animation-delay:-1.33s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.85s;animation-delay:-1.33s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(888 72) scale(0.88)"><path class="d" style="--f:-115px;animation-duration:0.79s;animation-delay:-2.31s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.79s;animation-delay:-2.31s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(962 72) scale(1.02)"><path class="d" style="--f:-100px;animation-duration:0.77s;animation-delay:-0.45s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.77s;animation-delay:-0.45s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1012 84) scale(0.92)"><path class="d" style="--f:-124px;animation-duration:0.79s;animation-delay:-0.75s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.79s;animation-delay:-0.75s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1045 100) scale(0.96)"><path class="d" style="--f:-135px;animation-duration:0.9s;animation-delay:-1.12s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.9s;animation-delay:-1.12s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g transform="translate(1075 123) scale(0.81)"><path class="d" style="--f:-189px;animation-duration:0.95s;animation-delay:-1.28s" d="M0-13C5-5 7-1 7 3A7 7 0 0 1-7 3C-7-1-5-5 0-13Z"/><path class="sp" style="animation-duration:0.95s;animation-delay:-1.28s" d="M-9 6q-5-7-10-5M9 6q5-7 10-5M0 2v-8"/></g>
+<g fill="#123A22"><path d="M826 222v88c0 14 74 14 74 0v-88z"/></g>
+<g fill="none" stroke="#CDF4CB" stroke-width="4"><path d="M826 252c0 14 74 14 74 0M826 281c0 14 74 14 74 0"/></g>
+<ellipse cx="863" cy="222" rx="37" ry="11" fill="#2F7F52"/>
+<g fill="#7DF0A5"><circle cx="884" cy="246" r="4"/><circle cx="884" cy="275" r="4"/><circle cx="884" cy="304" r="4"/></g>
+<g class="ok"><circle cx="1000" cy="262" r="33" fill="#138A4A" stroke="#fff" stroke-width="5"/><path d="M985 263l11 11 20-23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="u"><path d="M925 78V304a15 15 0 0 0 30 0" fill="none" stroke="#123A22" stroke-width="9" stroke-linecap="round"/>
+<g stroke="#123A22" stroke-width="4" stroke-linejoin="round"><path d="M925 78C815 82 747 131 747 196Q792 170 836 196C836 131 870 82 925 78Z" fill="#138A4A"/><path d="M925 78C870 82 836 131 836 196Q880 170 925 196C925 131 925 82 925 78Z" fill="#FFFFFF"/><path d="M925 78C925 82 925 131 925 196Q970 170 1014 196C1014 131 980 82 925 78Z" fill="#138A4A"/><path d="M925 78C980 82 1014 131 1014 196Q1058 170 1103 196C1103 131 1035 82 925 78Z" fill="#FFFFFF"/></g>
+<path d="M925 64v14" stroke="#123A22" stroke-width="8" stroke-linecap="round"/></g>
+<g transform="translate(842 60)"><g class="a l" style="animation-delay:-6s"><rect x="-39" y="-18" width="78" height="36" rx="18" fill="#D9503F" stroke="#fff" stroke-width="3"/><text y="7" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">SQLi</text></g></g>
+<g transform="translate(925 44)"><g class="a r" style="animation-delay:-4s"><rect x="-39" y="-18" width="78" height="36" rx="18" fill="#D9503F" stroke="#fff" stroke-width="3"/><text y="7" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">IDOR</text></g></g>
+<g transform="translate(1008 60)"><g class="a r" style="animation-delay:-2s"><rect x="-39" y="-18" width="78" height="36" rx="18" fill="#D9503F" stroke="#fff" stroke-width="3"/><text y="7" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">XSS</text></g></g>
 </g></svg>
