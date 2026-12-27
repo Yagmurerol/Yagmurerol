@@ -1,18 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security, Doğuş University, İstanbul">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2=".28"><stop offset="0" stop-color="#C81E5B"/><stop offset=".45" stop-color="#E23A50"/><stop offset=".74" stop-color="#FF7F3F"/><stop offset="1" stop-color="#FFC93D"/></linearGradient>
-<radialGradient id="s"><stop offset="0" stop-color="#FFF3B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFD65A" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect width="1200" height="340" rx="22"/></clipPath>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#0A1A5C"/><stop offset=".5" stop-color="#1238B8"/><stop offset="1" stop-color="#1F7BFF"/></linearGradient>
+<radialGradient id="s"><stop offset="0" stop-color="#7CD4FF" stop-opacity=".85"/><stop offset="1" stop-color="#2F8CFF" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1200" height="360" rx="22"/></clipPath>
 <path id="p" d="M0-14C2-4 4-2 14 0 4 2 2 4 0 14-2 4-4 2-14 0-4-2-2-4 0-14Z"/>
 </defs>
 <g clip-path="url(#c)">
-<rect width="1200" height="340" fill="url(#g)"/>
-<circle cx="960" cy="180" r="260" fill="url(#s)"/>
-<text x="72" y="150" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="76" fill="#fff">Yağmur Erol</text>
-<text x="75" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" fill="#fff">Backend Developer &amp; Application Security</text>
-<rect x="75" y="228" width="64" height="5" rx="2.5" fill="#FFD84D"/>
-<text x="75" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">C#, .NET, Spring Boot, OWASP</text>
-<path d="M960 46 1106 100V188C1106 258 1044 296 960 324 876 296 814 258 814 188V100Z" fill="#3D0F33" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
-<g font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700"><g fill="#fff"><text x="850" y="144">auth</text><text x="850" y="175">input</text><text x="850" y="206">access</text><text x="850" y="237">secrets</text></g><g fill="#FFD84D" text-anchor="end"><text x="1070" y="144">verified</text><text x="1070" y="175">validated</text><text x="1070" y="206">checked</text><text x="1070" y="237">hidden</text></g></g>
-<g fill="#fff"><use href="#p" transform="translate(770 78) scale(1.5)"/><use href="#p" transform="translate(1148 262) scale(1.7)"/><use href="#p" transform="translate(738 262) scale(.9)"/><use href="#p" transform="translate(1142 62)"/></g>
+<rect width="1200" height="360" fill="url(#g)"/>
+<circle cx="960" cy="170" r="270" fill="url(#s)"/>
+<g fill="#071347" opacity=".55">
+<path d="M0 342H1200V360H0Z"/>
+<path d="M58 342v-34h5v-20l9-14 9 14v20h5v34Z"/>
+<path d="M112 342v-14h20v-9h18v9h22v14Z"/>
+<path d="M196 342v-16h16a30 24 0 0 1 60 0h16v16ZM240 304v-8h4v8ZM184 342v-52l3-11 3 11v52ZM294 342v-52l3-11 3 11v52Z"/>
+<path d="M322 342v-12h24v-8h20v12h26v8Z"/>
+<path d="M440 342v-54h7v54ZM640 342v-54h7v54Z"/>
+<path d="M392 326H696v5H392Z"/>
+<path d="M716 342v-10h22v-13h14v-9l8-10 8 10v9h14v13h22v10Z"/>
+</g>
+<path d="M392 326Q424 318 443 289 543 356 643 289 662 318 696 326M468 303v24M493 314v13M518 320v7M568 320v7M593 314v13M618 303v24" fill="none" stroke="#071347" stroke-opacity=".55" stroke-width="3"/>
+<text x="72" y="118" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="76" fill="#fff">Yağmur Erol</text>
+<g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" fill="#fff">
+<text x="75" y="166" font-size="27">Backend Developer &amp; Application Security</text>
+<rect x="75" y="188" width="64" height="5" rx="2.5" fill="#5FD0FF"/>
+<g fill="none" stroke="#8FE0FF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M88 213 102 220 88 227 74 220ZM80 224v7q8 6 16 0v-7M102 220v9"/></g>
+<text x="114" y="228" font-size="21">Doğuş University</text>
+<path d="M330 235c-7-8-9-12-9-15a9 9 0 0 1 18 0c0 3-2 7-9 15Z" fill="none" stroke="#8FE0FF" stroke-width="2.6"/><circle cx="330" cy="220" r="2.6" fill="#8FE0FF"/>
+<text x="349" y="228" font-size="21">İstanbul</text>
+<text x="75" y="264" font-size="20" fill="#CFE6FF">C#, .NET, Spring Boot, OWASP</text>
+</g>
+<path d="M960 40 1106 94V182C1106 252 1044 290 960 318 876 290 814 252 814 182V94Z" fill="#081650" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<g font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700"><g fill="#fff"><text x="850" y="138">auth</text><text x="850" y="169">input</text><text x="850" y="200">access</text><text x="850" y="231">secrets</text></g><g fill="#6FE3FF" text-anchor="end"><text x="1070" y="138">verified</text><text x="1070" y="169">validated</text><text x="1070" y="200">checked</text><text x="1070" y="231">hidden</text></g></g>
+<g fill="#fff"><use href="#p" transform="translate(766 74) scale(1.4)"/><use href="#p" transform="translate(1150 236) scale(1.6)"/><use href="#p" transform="translate(742 226) scale(.8)"/><use href="#p" transform="translate(1146 60)"/></g>
 </g></svg>
