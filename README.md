@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Yağmur Erol – Backend Developer, Application Security" width="100%"></p>
 
 <p align="center">
-  <a href="https://yagmurerol-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1238B8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://yagmurerol-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-138A4A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/ya%C4%9Fmur-erol-83847b33a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:yagmurerol57@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
