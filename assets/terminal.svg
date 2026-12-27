@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security, Doğuş University, İstanbul">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#91EEDB"/><stop offset=".45" stop-color="#91EEDB"/><stop offset="1" stop-color="#96EFB5"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="350" rx="22"/></clipPath>
+<clipPath id="w"><rect x="656" y="98" width="366" height="196"/></clipPath>
+</defs>
+<style>
+.cover,.show,.shield,.tick,.lock{animation-duration:11s;animation-iteration-count:infinite}
+.cover{animation-timing-function:steps(24,end)}
+.k1{animation-name:k1}.k2{animation-name:k2}.k3{animation-name:k3}
+.s1{animation-name:s1}.s2{animation-name:s2}
+.shield{animation-name:sh}.tick{stroke-dasharray:90;animation-name:tk}.lock{animation-name:lk}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes k1{0%,4%{transform:translateX(0)}15%,100%{transform:translateX(330px)}}
+@keyframes k2{0%,30%{transform:translateX(0)}42%,100%{transform:translateX(330px)}}
+@keyframes k3{0%,48%{transform:translateX(0)}59%,100%{transform:translateX(330px)}}
+@keyframes s1{0%,19%{opacity:0}19.5%,100%{opacity:1}}
+@keyframes s2{0%,63%{opacity:0}63.5%,100%{opacity:1}}
+@keyframes sh{0%,19%{fill:#1E8068}20%,42%{fill:#D9503F}46%,100%{fill:#0B7A5B}}
+@keyframes lk{0%,42%{opacity:1}46%,100%{opacity:0}}
+@keyframes tk{0%,63%{stroke-dashoffset:90}70%,100%{stroke-dashoffset:0}}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cover{display:none}.lock{opacity:0}.show,.shield,.tick,.lock,.cur{animation:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="350" fill="url(#g)"/>
+<text x="72" y="126" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="76" fill="#073B33">Yağmur Erol</text>
+<g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" fill="#0A463C">
+<text x="75" y="173" font-size="26">Backend Developer &amp; Application Security</text>
+<rect x="75" y="196" width="64" height="5" rx="2.5" fill="#0B7A5B"/>
+<g transform="translate(0 8)">
+<g fill="none" stroke="#0B7A5B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M88 213 102 220 88 227 74 220ZM80 224v7q8 6 16 0v-7M102 220v9"/><path d="M330 235c-7-8-9-12-9-15a9 9 0 0 1 18 0c0 3-2 7-9 15Z"/></g>
+<circle cx="330" cy="220" r="2.6" fill="#0B7A5B"/>
+<text x="114" y="228" font-size="21">Doğuş University</text><text x="349" y="228" font-size="21">İstanbul</text>
+<text x="75" y="264" font-size="20" fill="#0F5648">C#, .NET, Spring Boot, OWASP</text>
+</g></g>
+<rect x="648" y="52" width="382" height="250" rx="14" fill="#062F2A" stroke="#fff" stroke-width="4"/>
+<circle cx="672" cy="76" r="6.5" fill="#FF6B5E"/><circle cx="694" cy="76" r="6.5" fill="#FFC64A"/><circle cx="716" cy="76" r="6.5" fill="#91EEDB"/>
+<path d="M650 98H1028" stroke="#1E5A50" stroke-width="2"/>
+<g clip-path="url(#w)" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="18" fill="#E9F9E3">
+<text x="674" y="133"><tspan fill="#91EEDB">$</tspan> curl /accounts/1043</text>
+<rect class="cover k1" x="672" y="114" width="352" height="28" fill="#062F2A"/>
+<g class="show s1"><text x="674" y="165" fill="#FF9384" font-weight="700">200 OK  data leaked</text></g>
+<text x="674" y="203"><tspan fill="#91EEDB">$</tspan> add access-check</text>
+<rect class="cover k2" x="672" y="184" width="352" height="28" fill="#062F2A"/>
+<text x="674" y="241"><tspan fill="#91EEDB">$</tspan> curl /accounts/1043</text>
+<rect class="cover k3" x="672" y="222" width="352" height="28" fill="#062F2A"/>
+<g class="show s2"><text x="674" y="273" fill="#96EFB5" font-weight="700">403 Forbidden</text><rect class="cur" x="822" y="258" width="10" height="19" fill="#E9F9E3"/></g>
+</g>
+<path class="shield" d="M1076 118 1152 146V196C1152 236 1120 258 1076 274 1032 258 1000 236 1000 196V146Z" fill="#0B7A5B" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<g class="lock" opacity="0"><rect x="1052" y="188" width="48" height="38" rx="6" fill="#fff"/><path d="M1062 188v-12a14 14 0 0 1 27-5" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+<path class="tick" d="M1047 196 1068 218 1107 174" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
