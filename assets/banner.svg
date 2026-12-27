@@ -1,11 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Yağmur Erol, Backend Developer and Application Security">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E382C"/><stop offset="1" stop-color="#6E7C69"/></linearGradient><clipPath id="c"><rect width="1200" height="340" rx="22"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1200" height="340" fill="url(#g)"/>
-<g fill="none" stroke="#F4EFEB" stroke-opacity=".08" stroke-width="2"><path d="M960 -30 1170 50V180C1170 300 1080 380 960 430 840 380 750 300 750 180V50Z"/><path d="M960 -90 1230 10V180C1230 330 1110 430 960 490 810 430 690 330 690 180V10Z"/></g>
-<text x="72" y="150" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="74" fill="#FBF9F5">Yağmur Erol</text>
-<text x="75" y="199" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#D5E0D2">Backend Developer · Application Security</text>
-<rect x="75" y="226" width="56" height="3" fill="#C9A98C"/>
-<text x="75" y="264" font-family="Consolas,Menlo,monospace" font-size="16" letter-spacing="2" fill="#E3DCD3">C# · .NET · SPRING BOOT · OWASP</text>
-<path d="M960 52 1100 104V188C1100 254 1040 290 960 318 880 290 820 254 820 188V104Z" fill="#1F261E" stroke="#A9B8A3" stroke-width="3"/>
-<g font-family="Consolas,Menlo,monospace" font-size="17"><g fill="#E3DCD3"><text x="858" y="146">auth</text><text x="858" y="176">input</text><text x="858" y="206">access</text><text x="858" y="236">secrets</text></g><g fill="#A8D5A2" text-anchor="end"><text x="1064" y="146">verified</text><text x="1064" y="176">validated</text><text x="1064" y="206">checked</text><text x="1064" y="236">hidden</text></g></g>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2=".28"><stop offset="0" stop-color="#C81E5B"/><stop offset=".45" stop-color="#E23A50"/><stop offset=".74" stop-color="#FF7F3F"/><stop offset="1" stop-color="#FFC93D"/></linearGradient>
+<radialGradient id="s"><stop offset="0" stop-color="#FFF3B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFD65A" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1200" height="340" rx="22"/></clipPath>
+<path id="p" d="M0-14C2-4 4-2 14 0 4 2 2 4 0 14-2 4-4 2-14 0-4-2-2-4 0-14Z"/>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="340" fill="url(#g)"/>
+<circle cx="960" cy="180" r="260" fill="url(#s)"/>
+<text x="72" y="150" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="76" fill="#fff">Yağmur Erol</text>
+<text x="75" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" fill="#fff">Backend Developer &amp; Application Security</text>
+<rect x="75" y="228" width="64" height="5" rx="2.5" fill="#FFD84D"/>
+<text x="75" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">C#, .NET, Spring Boot, OWASP</text>
+<path d="M960 46 1106 100V188C1106 258 1044 296 960 324 876 296 814 258 814 188V100Z" fill="#3D0F33" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<g font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700"><g fill="#fff"><text x="850" y="144">auth</text><text x="850" y="175">input</text><text x="850" y="206">access</text><text x="850" y="237">secrets</text></g><g fill="#FFD84D" text-anchor="end"><text x="1070" y="144">verified</text><text x="1070" y="175">validated</text><text x="1070" y="206">checked</text><text x="1070" y="237">hidden</text></g></g>
+<g fill="#fff"><use href="#p" transform="translate(770 78) scale(1.5)"/><use href="#p" transform="translate(1148 262) scale(1.7)"/><use href="#p" transform="translate(738 262) scale(.9)"/><use href="#p" transform="translate(1142 62)"/></g>
 </g></svg>
